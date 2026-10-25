@@ -98,8 +98,17 @@ Mechanics checklist (from the task):
 
 ## Build & QA
 
-- `./gradlew build` on NL (Java 25) → `build/libs/extra-additions-revamped-26.1.2-0.6.0-port1.jar`.
-- Dedicated server boot QA: `gradlew runServer` — expect "Loaded N recipes" with zero parse
-  errors and 6 items + 1 creative tab registered.
-- Client QA (creative tab, hammers in hand, crafting remainders, eating the flesh item) —
-  see qa-log in the handoff.
+- Artifact: `extra-additions-revamped-26.1.2-0.6.0-port1.jar` (86 entries, 31 recipe JSONs;
+  manifest `Implementation-Version: 0.6.0-port1` — fixed so `${file.jarVersion}` is not `0.0NONE`).
+- Dedicated server boot QA (2026-10-25, fleet `qa_server.sh`, several passes): result
+  `STARTED saved=yes errors=0`; world saved and stopped cleanly over RCON;
+  mod line `Extra Additions Revamped (extra_additions_revamped)` loaded.
+- Recipes: `Loaded 1545 recipes` = 1515 vanilla (26.1.2 server jar) + **30 of ours**; the 31st
+  (`rack_recipe`) is skipped by design — its `neoforge:registered` conditions are false because
+  MineColonies is absent in the dev environment — with **zero** Syntax-error/duplicate errors.
+- RCON registry probe: `/give` argument-parse check — all six items resolve
+  (`No player was found` = item parsed, just no player online); control
+  `extra_additions_revamped:no_such_item_xx` returns `Unknown item` as expected.
+- Client QA (Xvfb :99, ffmpeg x11grab shots, samples archived on fi): dev client boots with
+  **zero ERROR lines**; item textures bake into `minecraft:textures/atlas/items.png-atlas`
+  without missing-texture or model-definition errors; creative-tab visual pass below (qa log).

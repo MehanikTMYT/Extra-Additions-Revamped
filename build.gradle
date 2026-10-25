@@ -84,6 +84,19 @@ dependencies {
     //   until the official Create port ships (see PORT_NOTES.md).
 }
 
+
+// Manifest: ${file.jarVersion} in neoforge.mods.toml reads Implementation-Version;
+// without it FML shows 0.0NONE (spotted in server QA 2026-10-25).
+jar {
+    manifest {
+        attributes(
+            "Implementation-Title": project.mod_name,
+            "Implementation-Vendor": project.mod_authors,
+            "Implementation-Version": project.mod_version
+        )
+    }
+}
+
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
