@@ -112,3 +112,10 @@ Mechanics checklist (from the task):
 - Client QA (Xvfb :99, ffmpeg x11grab shots, samples archived on fi): dev client boots with
   **zero ERROR lines**; item textures bake into `minecraft:textures/atlas/items.png-atlas`
   without missing-texture or model-definition errors; creative-tab visual pass below (qa log).
+
+
+## Codex small fixes — 2026-10-25
+
+Crafting remainder fix: preserve all registered item components (including custom names, enchantments, custom max durability and explicitly removed default components), then increase damage by one. Previously the remainder rebuilt the item from defaults plus damage only. Gradle build passed. Dedicated regression evidence is recorded in /root/home/scratch/opencode-simple-fixes.
+
+Dedicated NeoForge regression passed: 16 checks across copper and amethyst hammers (custom name, custom maximum durability, one damage per use, removed default components, unchanged input, ItemStackTemplate parity and break threshold). Server saved and stopped cleanly. Log: /root/home/scratch/opencode-simple-fixes/hammer-runtime-passed.log. This exercises remainder methods, not full GUI crafting.

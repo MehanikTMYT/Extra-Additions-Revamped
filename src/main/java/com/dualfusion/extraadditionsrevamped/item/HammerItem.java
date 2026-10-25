@@ -4,6 +4,8 @@ import com.dualfusion.extraadditionsrevamped.ExtraAdditionsRevamped;
 import net.minecraft.core.component.DataComponentPatch;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.AxeItem;
@@ -56,7 +58,17 @@ public abstract class HammerItem extends AxeItem {
         if (maxDamage <= 0 || nextDamage >= maxDamage) {
             return null;
         }
-        DataComponentPatch patch = DataComponentPatch.builder().set(DataComponents.DAMAGE, nextDamage).build();
+        // Preserve names, enchantments, custom data and explicitly removed defaults.
+        DataComponentPatch.Builder remainder = DataComponentPatch.builder();
+        for (DataComponentType<?> type : BuiltInRegistries.DATA_COMPONENT_TYPE) {
+            var component = instance.getTyped(type);
+            if (component != null) {
+                remainder.set(component);
+            } else if (instance.typeHolder().value().components().has(type)) {
+                remainder.remove(type);
+            }
+        }
+        DataComponentPatch patch = remainder.set(DataComponents.DAMAGE, nextDamage).build();
         return new ItemStackTemplate(instance.typeHolder(), 1, patch);
     }
 
