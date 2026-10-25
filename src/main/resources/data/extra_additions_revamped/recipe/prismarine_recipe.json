@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "extra_additions_revamped:copper_hammer",
+    "b": "extra_additions_revamped:diamond_nugget",
+    "c": "minecraft:stone"
+  },
+  "result": {
+    "id": "minecraft:prismarine_shard",
+    "count": 1
+  }
+}

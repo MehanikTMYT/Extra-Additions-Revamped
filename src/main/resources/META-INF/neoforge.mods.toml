@@ -1,0 +1,39 @@
+# neoforge.mods.toml for Extra Additions Revamped (Minecraft 26.1.2 port of upstream 0.6.0)
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL="https://modrinth.com/mod/extra-additions-revamped"
+
+[[mods]]
+modId="extra_additions_revamped"
+version="${file.jarVersion}"
+displayName="Extra Additions Revamped"
+displayURL="https://modrinth.com/mod/extra-additions-revamped"
+credits="Original mod: KerbalMissile (Extra Additions / Extra Additions Revamped), published by DualFusion studios under MIT. Minecraft 26.1.2 port: MehanikTMYT."
+authors="KerbalMissile, DualFusion studios, MehanikTMYT"
+description='''
+Revamped version of Extra Additions: adds numerous recipes and mod compatibility
+(Extra Additions Revamped, upstream 0.6.0, ported to Minecraft 26.1.2 / NeoForge).
+
+Items: Iron Rod, Stone Stick, Diamond Nugget, Copper Hammer, Amethyst Hammer,
+Flattened Rotten Flesh. Recipes: trident, bell, bundle, glow item frame, torch,
+clay-to-brick campfire cooking, leather from flattened rotten flesh, paper from
+sugarcane/bamboo, string from feathers/cobwebs, cobweb, dead bush sticks,
+stone/cobblestone/cracked stone bricks with hammers, diamond nuggets,
+prismarine shard, MineColonies rack. MineColonies compatibility is optional and
+data level only (neoforge:registered conditions).
+'''
+
+[[dependencies.extra_additions_revamped]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2,26.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.extra_additions_revamped]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.81,)"
+    ordering="NONE"
+    side="BOTH"

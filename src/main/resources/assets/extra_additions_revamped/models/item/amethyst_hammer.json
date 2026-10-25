@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "extra_additions_revamped:item/amethyst_hammer_texture"
+  }
+}

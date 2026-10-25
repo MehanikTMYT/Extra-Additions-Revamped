@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " aa",
+    " ba",
+    "b  "
+  ],
+  "key": {
+    "a": "extra_additions_revamped:iron_rod",
+    "b": "minecraft:prismarine_shard"
+  },
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1
+  }
+}

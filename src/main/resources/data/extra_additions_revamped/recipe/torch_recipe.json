@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:glowstone_dust",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "minecraft:torch",
+    "count": 4
+  }
+}

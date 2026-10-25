@@ -1,0 +1,17 @@
+Extra Additions Revamped — Minecraft 26.1.2 / NeoForge 26.1.2 port
+
+This is a port of Extra Additions Revamped 0.6.0 (Minecraft 1.21.1, NeoForge),
+originally created by KerbalMissile and owned & published by DualFusion studios
+under the MIT license (Modrinth: https://modrinth.com/mod/extra-additions-revamped).
+
+Ported to Minecraft 26.1.2 / NeoForge 26.1.2.81+ / Java 25 by MehanikTMYT (fleet),
+distributed under the same MIT license (see LICENSE).
+
+Items upstream: iron_rod, stone_stick, diamond_nugget, copper_hammer,
+amethyst_hammer, flattened_rotten_flesh. The diamond_nugget and
+flattened-rotten-flesh item textures are derivative recolors created upstream
+(see LICENSE_AUDIT.md); all other textures are the upstream authors' own art.
+
+The upstream recipe "prismarine_recipe_3" (create:mixing) is intentionally
+absent: it is skipped until an official Create port ships, and it required an
+invalid ingredient tag upstream.

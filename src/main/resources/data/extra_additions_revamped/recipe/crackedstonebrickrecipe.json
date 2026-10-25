@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#extra_additions_revamped:hammer",
+    "minecraft:stone_bricks"
+  ],
+  "result": {
+    "id": "minecraft:cracked_stone_bricks",
+    "count": 1
+  }
+}

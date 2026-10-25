@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "extra_additions_revamped:diamond_nugget"
+  },
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  }
+}

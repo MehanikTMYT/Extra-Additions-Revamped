@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond"
+  ],
+  "result": {
+    "id": "extra_additions_revamped:diamond_nugget",
+    "count": 9
+  }
+}

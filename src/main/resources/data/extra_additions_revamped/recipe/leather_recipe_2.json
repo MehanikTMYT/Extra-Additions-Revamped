@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "misc",
+  "experience": 1.0,
+  "cookingtime": 600,
+  "ingredient": "extra_additions_revamped:flattened_rotten_flesh",
+  "result": {
+    "id": "minecraft:leather"
+  }
+}
